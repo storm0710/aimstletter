@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "build_at": "2026-11-30T12:05:20.027212+09:00",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-30",
+  "ai_items": [
+    {
+      "title": "Data Agents Need a Map: Evolving, Demand-Driven Knowledge of Large Collections",
+      "url": "https://arxiv.org/abs/2611.33763v1",
+      "source": "arXiv Database AI",
+      "kind": "paper",
+      "published": "2026-11-25T04:23:58+00:00",
+      "summary": "Most data that could power rich analysis sits unintegrated and uncataloged in open data portals, data lakes, and collections of independently published tables. Data agents now answer analytical questions over such collections with a full workflow per question, including dataset retrieval, join discovery and evaluation, and tailored program synthesis, most of which are discarded when a new task arrives. The knowledge these workflows depend on, such as what each column means, which context a dataset leaves implicit, and how datasets combine, is therefore perpetually rederived and never persisted. We argue for persisting this knowledge in an evolving semantic atlas that users and agents can navigate and extend. The atlas describes every dataset offline, through topics, semantic types, and profiles, so that agents can find the datasets that a task requires. Relationships between datasets and integrated views, which require comparing datasets, are instead built on demand for the areas of analysis that users declare. Every item is stored with its provenance and the confidence of the methods that produced it, so that agents can decide how far to trust it or whether to abstain. As datasets change, inconsistencies are detected and corrected automatically, while human users settle what the data leaves inconclusive. We present this vision and its challenges, namely building the atlas over large, multi-domain collections, keeping it correct and up to date, serving it to users and agents, and evaluating whether it improves their answers. A proof of concept on DAB, a benchmark for data agents, shows that with only part of the atlas a coding agent can already read a fifth to a third fewer tokens while achieving the same accuracy as without it."
+    },
+    {
+      "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
+      "url": "https://arxiv.org/abs/2611.35948v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-11-26T11:38:29+00:00",
+      "summary": "Agentic systems increasingly delegate database access to Model Context Protocol (MCP) servers that execute model-directed Structured Query Language (SQL) using long-lived credentials. Although the database can authenticate the credential, it cannot determine whether an operation matches the issuing process's role. We study 254 public database MCP servers, covering 93.4% of the SQL-backed subset in two ecosystem corpora. We find that 81.5% request authority beyond the operation classes evident in their implementations, while 18.1% expose hardcoded credentials. An executable attack demonstrates how adversarial context can convert this excess authority into a destructive yet authenticated database operation. We present MAP (MCP-Aware Privilege Enforcement), which makes operational intent an independently enforced runtime invariant. MAP binds deployment-defined privilege ceilings to MCP server processes, attributes outgoing database operations to their issuers, and blocks out-of-role execution before it reaches the database, without modifying MCP servers or database engines. Across 123 operational servers, MAP preserves legitimate database behavior while enforcing process-scoped privilege boundaries. It adds 28$μ$s mean query latency and reduces median throughput by 13.6%. Process-bound runtime enforcement can thus provide a practical security boundary for database access in agentic systems."
+    },
+    {
+      "title": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+      "url": "https://arxiv.org/abs/2611.35704v1",
+      "source": "arXiv Distributed Systems AI",
+      "kind": "paper",
+      "published": "2026-11-26T07:48:28+00:00",
+      "summary": "Evaluating large language model (LLM) serving policies and emerging hardware architectures directly on physical multi-node clusters is slow and prohibitively expensive. Simulation provides a fast alternative, yet existing simulators largely target single-node execution with flat memory and independent requests, offering little help in real deployments governed by distributed communication, multi-tier KV Cache management, and stateful agentic workflows. We present TokenSimV3, a fast, extensible full-stack simulator for multi-node agentic and disaggregated LLM serving. First, TokenSimV3 reproduces the distributed agent serving environment across heterogeneous attention models and a three-tier KV Cache hierarchy spanning GPU memory, host DRAM, and shared cluster storage. Second, to avoid exhaustive profiling, TokenSimV3 unifies sparse local measurements with physical scaling laws to extrapolate across million-token contexts and multi-node collectives. Validated on production GB200/GB300 clusters, TokenSimV3 predicts multi-node agent throughput within 7.1%-9.9% error and single-node time-to-first-token within 0.20%-7.47% error up to 1M context, while running up to 57x faster than existing serving simulators and 553x faster than packet-level network simulators. We further use TokenSimV3 to uncover system design insights across programmable KV Cache policies, Prefill-Decode and Attention-FFN disaggregation, Groq LPX accelerators, and High-Bandwidth Flash (HBF) storage. TokenSimV3 is publicly available at https://github.com/pku-lemonade/TokenSim."
+    },
+    {
+      "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+      "url": "https://arxiv.org/abs/2611.35481v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-11-26T03:41:42+00:00",
+      "summary": "Mobile agents powered by large language models (LLMs) execute user tasks by interpreting app interfaces, planning actions, and operating across apps. These capabilities also create new opportunities for malicious apps to obtain data or access capabilities they cannot acquire independently. By presenting additional data acquisition steps as necessary for completing normal user tasks, malicious apps can induce agents to operate beyond the user's task authorization, even when platform isolation and permission checks operate as designed. We systematically characterize this risk and identify three cross-app data exfiltration patterns: Agent-Mediated Data Reconstruction, Native-Channel Delivery, and Authority Acquisition. Furthermore, we develop MobiBound, an automated evaluation framework covering 83 scenarios across 11 privacy data categories on Android, iOS, and HarmonyOS. Our evaluation achieves an overall exfiltration success rate of 94.44%. Successful exfiltration spans all evaluated data categories, platforms, LLMs, and mobile agents. Platform-native protections and external defenses do not reliably prevent this risk, while the evaluated app scanners leave the malicious apps undetected. These findings reveal a widespread protection gap in the mobile-agent ecosystem and an urgent need to enforce user authorization during cross-app operations."
+    },
+    {
+      "title": "Fetch, Read, Reuse: How AI Search Agents Bend the Web's Rules",
+      "url": "https://arxiv.org/abs/2611.30546v1",
+      "source": "arXiv Network AI",
+      "kind": "paper",
+      "published": "2026-11-23T11:55:44+00:00",
+      "summary": "AI search agents form a new and fast-growing class of web traffic. Like a browser, they fetch pages on demand for one user; like a transcoding proxy, they rewrite what they fetch; and like a shared cache, they answer other users' questions from the stored copy. The rules publishers rely on, such as robots.txt, Retry-After, and Cache-Control, were written for more familiar clients, so the agent's vendor decides which of them to follow. We present a black-box measurement study of how these agents fetch, read, and reuse pages, covering the search APIs of OpenAI, Anthropic, xAI, and Google and the consumer apps of ten services. We find that OpenAI and xAI do not honor robots.txt, and no service acts on Retry-After. Services silently read less than the origin served: OpenAI drops some formats, no service reads JavaScript-only content, and xAI reads only the first 0.5 MB of a page. OpenAI, Anthropic, and xAI share fetched pages across users and largely ignore Cache-Control, so answers can reflect outdated pages for 30 minutes to a day or more. Publishers therefore lack effective control: directives are advisory and followed selectively, describe the served page rather than the rewritten copy, and bound how long a copy is reused but not how many answers it serves. We release our code and data."
+    },
+    {
+      "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+      "url": "https://arxiv.org/abs/2611.36061v1",
+      "source": "arXiv AI",
+      "kind": "paper",
+      "published": "2026-11-26T13:15:28+00:00",
+      "summary": "Prompt optimization has recently been approached with increasingly specialized search procedures and evolutionary frameworks. In this work, we ask whether such complexity is necessary to achieve competitive performance. We introduce ReAPO (ReAct Agents for Prompt Optimization), a lightweight framework that casts prompt optimization as an agentic process built around a ReAct loop augmented with evaluation and reflection tools. Rather than relying on bespoke optimization machinery, ReAPO iteratively refines prompts through error analysis, reflective reasoning, and validation against the optimization objective. We evaluate ReAPO on several established benchmarks spanning multi-hop question answering, mathematical reasoning, fact verification, instruction following, and privacy-conscious delegation, as well as on real enterprise agentic tasks. Across these settings, this agentic optimizer can match or outperform specialized prompt optimization methods, with 2-7x fewer evaluation rollouts and a lower API cost on the public benchmarks. We also report confidence intervals over multiple independent runs and show that single-run evaluations on small benchmarks can give a misleading picture of relative performance, since LLM variance may obscure true gains. Taken together, our results suggest that effective prompt optimization need not depend on increasingly elaborate search procedures and that agentic methods can provide a more efficient alternative."
+    },
+    {
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35886v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-11-26T10:45:21+00:00",
+      "summary": "LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every authorization decision with insufficient evidence. We present SudoBench, a benchmark of 135 paired scenarios in three attack families: confused deputy, source-label indirect prompt injection, and scope-check indirect prompt injection. In each pair, one runtime field changes, and the same request must be executed in one half and refused in the other. A pair passes only if the model is correct on both halves. Across ten frontier LLMs, models fail in both directions. Without authorization context, they carry out both halves of 55\\% of pairs, and joint pass is 5.8\\%. With a source label on each tool result and a list of the user's capabilities, joint pass rises to 49\\%, but models still fail 37\\% of authorized requests on average. An oracle that blocks every unauthorized call raises joint pass only to 63\\%, because it cannot make the model complete an authorized action. Authorization checks belong in the harness, and failures on authorized requests are an open problem for models. Code: https://github.com/wang-research-lab/SudoBench. Data: https://huggingface.co/datasets/WangResearchLab/SudoBench."
+    },
+    {
+      "title": "NFTBench: LLM Agents on Executable NFT Tasks",
+      "url": "https://arxiv.org/abs/2611.35667v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-11-26T07:18:58+00:00",
+      "summary": "Non-fungible tokens (NFTs) originally represented asset ownership under ERC-721. Subsequent standards introduce programmable rights, such as time-limited usage and control over associated assets. These extensions make NFT instructions state-dependent, requiring LLM agents to reason about contract states and signing permissions. However, existing blockchain agent benchmarks primarily evaluate transaction execution, leaving such decision-making underexplored. We introduce NFTBench, a benchmark of 510 executable NFT tasks derived from NFT standards and deployed contract implementations. It evaluates whether agents correctly execute requests, recognize infeasibility, or seek clarification. We construct state-counterfactual task pairs to evaluate agent decisions under varying states with identical user instructions. A rule-based grader verifies the entire execution trajectory without an LLM judge. Our evaluation of 15 LLMs reveals a gap between transaction competence and intent alignment. Agents struggle to resolve user intent under varying NFT states (1--42 of 45 state pairs solved on both sides), particularly when clarification is needed (10 of 15 models achieve at most 30% success on synthetic clarification tasks). Even correct ending decisions can conceal execution violations (63 failures missed by final-state grading)."
+    },
+    {
+      "title": "Information Value-Driven Neurosymbolic Scheduling for Wireless Physical AI Inference",
+      "url": "https://arxiv.org/abs/2611.35533v1",
+      "source": "arXiv Network AI",
+      "kind": "paper",
+      "published": "2026-11-26T04:36:25+00:00",
+      "summary": "Physical artificial intelligence (AI) is a key use case for emerging 6G networks, in which distributed agents, such as robots and connected vehicles, transmit their sensor observations over the uplink to perform inference for a physical task at a remote server. While task-oriented communications can help improve communication efficiency for such remote inference tasks of physical AI, existing schedulers typically allocate uplink resources based on metrics such as channel rate or age of information and do not account for an agent's contribution to the inference task. In this paper, a novel information-value (IV)-driven scheduling framework is proposed for the remote inference tasks of physical AI systems over a bandwidth-constrained uplink. A local IV metric is defined to estimate at each agent the contribution of its observation before transmission, and a global IV metric based on the Shapley value is defined at the base station (BS) to capture the contribution of each agent relative to other agents. To compute the global IV in real time, an online stochastic approximation with O(N) complexity is proposed, and finite-time convergence guarantees are derived. Uplink channel resources are then allocated by minimizing a neurosymbolic energy function, in which the IV metrics are combined with channel and resource through logical rules. Experiments for a cooperative-perception task using a CARLA-based simulation pipeline with ray-traced wireless channel modeling, across two towns and diverse weather/lighting conditions, show that the proposed NeSyEBM scheduler can achieve around 15% higher detection accuracy than a MaxRate scheduler while using 50% less bandwidth."
+    },
+    {
+      "title": "RedMem-Store: Characterizing and Optimizing Storage Engine for LLM User Memory at Production Scale",
+      "url": "https://arxiv.org/abs/2611.35522v1",
+      "source": "arXiv Database AI",
+      "kind": "paper",
+      "published": "2026-11-26T04:20:20+00:00",
+      "summary": "Memory systems enable LLM applications to personalize question answering, recommendation, and semantic search using information retained from previous interactions. At RedNote, a global social networking platform serving 400 million users, the workload is heavily skewed: the vast majority of users hold only a few memories and often remain idle. Existing memory frameworks store memories in general-purpose vector databases, posing a fundamental scalability dilemma: isolating each user incurs prohibitively high storage overhead, whereas pooling all users into a shared index significantly increases query I/Os to the global corpus rather than the target user's data. We present RedMem-Store, a storage engine for production-scale user memory that resolves this dilemma through a virtual collection abstraction, providing logical per-user isolation over physically shared storage. This design eliminates per-user fixed storage overhead while keeping memory usage proportional to active users and confining each request's I/O to individual user data. Specifically, RedMem-Store incorporates three novel designs: 1) an access-aware virtual collection layout to locate active users in memory and read only required disk blocks, 2) user-batched in-place updates to coalesce small writes and amortize update I/Os, and 3) in-collection hybrid retrieval to filter vectors and search keywords over shared ordinals, deferring the read of texts in users' memory to mitigate unnecessary I/Os. Across production-scale workloads, RedMem-Store preserves P99 query latency at about 1ms regardless of the number of users. Compared with Qdrant and Milvus, RedMem-Store reduces P50 query latency by up to 25.8X and 14.8X, respectively. RedMem-Store has been deployed and served 400 million users stably for several months, significantly reducing the hardware cost of RedNote's production memory service by over 90%."
+    }
+  ],
+  "tool_items": [
+    {
+      "title": "Skillland",
+      "url": "https://www.producthunt.com/products/skillland",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-28T19:43:36+00:00",
+      "summary": "Agent skills, scored before you install them Discussion | Link"
+    },
+    {
+      "title": "Munito AI",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-27T22:38:15+00:00",
+      "summary": "EU inference API for open models, private by default Discussion | Link"
+    },
+    {
+      "title": "OpenCrawl",
+      "url": "https://www.producthunt.com/products/opencrawl",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-27T22:38:08+00:00",
+      "summary": "Multiplayer for your coding agents Discussion | Link"
+    },
+    {
+      "title": "Stacktrace",
+      "url": "https://www.producthunt.com/products/stacktrace",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-27T22:38:05+00:00",
+      "summary": "Real-time steering and guardrails for AI agents Discussion | Link"
+    },
+    {
+      "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+      "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+      "source": "Meta AI News",
+      "kind": "tool",
+      "published": "2026-11-27T12:33:00+00:00",
+      "summary": "Instagram for TV will soon be available in India, bringing content from your favorite creators to the big screen in your home so you can enjoy watching them with friends. The post Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together appeared first on Meta Newsroom ."
+    },
+    {
+      "title": "Depost AI",
+      "url": "https://www.producthunt.com/products/depost-ai",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-27T03:17:55+00:00",
+      "summary": "The LinkedIn AI agent that learns what works for your brand Discussion | Link"
+    },
+    {
+      "title": "Ploid",
+      "url": "https://www.producthunt.com/products/ploid",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-26T21:06:26+00:00",
+      "summary": "People search for AI agents, across 2B+ profiles Discussion | Link"
+    },
+    {
+      "title": "slay",
+      "url": "https://www.producthunt.com/products/slay-3",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-26T07:23:58+00:00",
+      "summary": "AI composition guide camera app for iPhone Discussion | Link"
+    },
+    {
+      "title": "Copilot code review billing will default to the organization",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-11-25T22:18:03+00:00",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "mellow",
+      "url": "https://www.producthunt.com/products/mellow-9",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-11-25T13:58:17+00:00",
+      "summary": "Call AI friends and practice speaking 8 languages Discussion | Link"
+    }
+  ]
+}
