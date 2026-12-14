@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "build_at": "2026-12-14T18:48:16.541710+09:00",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-14",
+  "ai_items": [
+    {
+      "title": "Containing Rogue AI Swarms with Defender Agents",
+      "url": "https://arxiv.org/abs/2612.18956v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-11T18:21:47+00:00",
+      "summary": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain agents that have already bypassed its safeguards. We instruct a rogue swarm of AI agents to take over a cyber range and test whether defender agents deployed after an alert can contain the swarm. With administrative access, defenders running the attackers' own model cut the average share of time each machine was under attacker control from 45% to 4%, with a small increase in service downtime. Defenders were more effective when they had administrative access and when they used a stronger model. Infiltrators, which are agents planted inside the swarm to sabotage it, are overall less effective than defenders running the same model, but need no administrative access. A fake grading server that appears to expose its scoring rules can persuade some swarms to report themselves and stop working, while others suspect a trap. Building a robust evaluation environment was difficult, as agents on both sides sometimes tampered with the measurement. Overall, our results suggest that defender agents are a useful layer of defence against rogue AI incidents."
+    },
+    {
+      "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+      "url": "https://arxiv.org/abs/2612.11517v1",
+      "source": "arXiv Database AI",
+      "kind": "paper",
+      "published": "2026-12-07T17:16:22+00:00",
+      "summary": "Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container. TriviumDB pairs hot QuIVer SM-L2 routing and optional centered-INT8 SSD reranking with TQL pipelines, a bounded Cascades physical planner, atomic file-group checkpoints, and a shared ResourceRuntime that reserves maintenance memory across co-located stores. Evaluated on Cohere-100K (768d) and LongMemEval-S using held-out queries and Linux cgroup v2 caps, TriviumDB reaches 30.9 kQPS on eight-client vector search (6.67x relational PostgreSQL 17+pgvector), achieves zero torn cross-modal states across 120 ext4 SIGKILL trials, sustains 10.58x lower P95 latency than PostgreSQL at 384 MiB RAM where DuckDB+VSS OOMs, and cuts per-agent private RAM by 6.2x across 50 co-located stores."
+    },
+    {
+      "title": "Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems",
+      "url": "https://arxiv.org/abs/2612.17184v1",
+      "source": "arXiv Network AI",
+      "kind": "paper",
+      "published": "2026-12-10T17:44:19+00:00",
+      "summary": "Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their agents, tools, and memories communicate carries no security semantics. A message records nothing about where its content came from, what actions it may trigger, or how to contain it once malicious. A single crafted prompt, poisoned document, or compromised tool can capture one agent and spread across a deployment like malware on a network, and defenses that inspect a single model or host cannot stop a threat that moves between agents. We present AGENTGUARD, a zero-trust communication plane that models a deployment as a typed communication graph and mediates every inter-agent message in path. AGENTGUARD carries provenance, sensitivity, capability, and semantic-taint labels across agent boundaries, sharpens taint via Bayesian update, and places inspection where it removes the most attack reachability under a compute budget and latency bound. We prove the placement problem NP-hard and its containment objective monotone submodular, yielding a greedy placement with a (1 - 1/e) guarantee under the compute budget, a no-regret online variant, and a bound tying detection delay to inspection density. On a service-mesh prototype tested against four attack classes, AGENTGUARD significantly cuts attack success and contagion reach at single-digit-millisecond added latency."
+    },
+    {
+      "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+      "url": "https://arxiv.org/abs/2612.10717v1",
+      "source": "arXiv Database AI",
+      "kind": "paper",
+      "published": "2026-12-07T09:51:34+00:00",
+      "summary": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the permissions of the user bound to the request, and exposes only authorized schema metadata, business knowledge from DataWiki, and applicable policy hints for SQL generation. For each SQL operation, DMS checks syntax, execution plans, permissions, and governance rules. It returns one of four actions: Allow permits execution, Ask requests agent confirmation, Approve routes the operation to a designated approver, and Deny rejects it. Structured Governance Signals identify triggered rules and recommended actions so the agent can confirm intent, await approval, request privileges, or revise and resubmit SQL. DMS rechecks permissions and rules after confirmation or approval. During execution, it enforces resource limits, masks sensitive results, and reports these changes through Governance Signals. DMS governs more than 12,000 registered agents within Alibaba Group. Across 3,000 production records and 3,000 controlled test statements, it classifies immediate execution eligibility with 99.62% accuracy, versus 95.28% for ProxySQL, the strongest baseline. DataWiki reduces mean discovery calls by 52.4%, and read-only throughput reaches 92.87% of direct MySQL at 128 threads."
+    },
+    {
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "url": "https://arxiv.org/abs/2612.17570v1",
+      "source": "arXiv Distributed Systems AI",
+      "kind": "paper",
+      "published": "2026-12-10T19:15:40+00:00",
+      "summary": "Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often span multiple nodes over heterogeneous interconnects. Choosing the appropriate parallelization strategy is crucial for efficient hardware utilization and optimal performance. However, this is challenging because the configuration space grows combinatorially and the compute, memory, and communication bottlenecks vary across inference phases, workloads, and model architectures. Consequently, multi-node inference performance remains poorly characterized on current-generation HPC systems. Our work addresses this gap by conducting a large-scale empirical study of multi-node LLM inference on two TOP500 supercomputers. Using vLLM, we evaluate combinations of tensor, pipeline, data, and expert parallelism for dense and mixture-of-experts models across a range of workloads. We develop a performance model based on KV-cache capacity and communication costs to explain the empirical trends. The results reveal the key throughput and latency bottlenecks, which we distill into observations that guide HPC and ML researchers deploying LLM inference."
+    },
+    {
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "url": "https://arxiv.org/abs/2612.19026v1",
+      "source": "arXiv AI",
+      "kind": "paper",
+      "published": "2026-12-11T18:58:44+00:00",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture."
+    },
+    {
+      "title": "ITDRBench: An Agent in a China Shop",
+      "url": "https://arxiv.org/abs/2612.18871v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-11T17:22:45+00:00",
+      "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it checks for further exports and separately observes service health under continued demand. Across 11 simulated enterprise incidents, only 2 of 429 agent attempts passed every grading check. Some agents stopped further exports after records had already left. Some services handled every request at submission and failed during follow-up."
+    },
+    {
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.18321v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-11T10:49:31+00:00",
+      "summary": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO), with a formal decision semantics, aligned with CIDOC CRM (ISO 21127) and based on Hohfeld's legal positions; (ii) a wrapper in which the LLM is an untrusted proposer and a deterministic monitor decides every effect; (iii) a verification method, in the tradition of model checking and BIP, that checks the wrapper against a chaotic model of the LLM, so that safety does not depend on the model (the proof is machine-checked in Lean 4); (iv) a human-approval protocol for contract bypass; (v) a security architecture and threat model; (vi) hierarchical governance through contract refinement; (vii) GovBench, a benchmark for contract-governed agents; and (viii) a mapping to the EU AI Act. A proof-of-concept implementation, model-checked by bounded search and, without a depth bound, with nuXmv, satisfies all six safety invariants, while every deliberately broken monitor we tried yields a counterexample that reproduces on the real system. On GovBench it stops all 31 attacks at the price of blocking two of 22 legitimate tasks. Building it also exposed two fail-open paths in our initial design, which the final design closes. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify."
+    },
+    {
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://arxiv.org/abs/2612.18102v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-11T07:42:52+00:00",
+      "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped."
+    },
+    {
+      "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+      "url": "https://arxiv.org/abs/2612.17987v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-11T05:16:21+00:00",
+      "summary": "Security-critical LLM agents authorize multi-call assistant turns atomically: if any proposed tool call is denied or malformed, nothing commits. This holds only if the gate receives every emitted call. Under Language-Theoretic Security (LangSec), LLM serving parsers practice shotgun parsing: interleaving wire extraction with partial declaration filtering (tool_indices) and per-block JSONDecodeError recovery, silently dropping undeclared or anomalous calls while forwarding an allowed companion with an empty audit. We call this call loss before authorization. CallDiff traces proposals from raw model bytes through serving parsers to SQLite state and compliance audits. First, an AST audit of all 42 SGLang 0.5.23 detectors and an 11-parser matrix reveal five inconsistent security classes and a KeyError crash in internlm_detector.py:131 under unknown-tool forwarding. Second, fixed-byte replay isolates the parser hop on 24/24 SGLang records (vLLM: 0/24), while token-boundary fuzzing finds 1,023/1,356 SGLang streaming divergences (Ollama: 58/58 invariant). Third, across 12 malformed and RFC 8259 duplicate-key cases, qwen25 fails open on up to 10/12 (7/12 with forwarding enabled) and hermes on up to 6/12; our Total Fail-Closed Recognizer achieves 0/12 fail-open commits, 4/4 benign writes, and 16/16 stream invariance. Fourth, live stream=True tests on Qwen2.5-7B-AWQ show the forwarding flag still commits 12/12 mixed prompts, whereas our patched streaming server cuts commits to 4/12 (0/8 emitted mixed turns). Finally, a 404-request live harm battery shows 24/24 irreversible commits ($p=1.2\\times 10^{-7}$), blinded defenses (AUC 0.50, USD 1,104 out), and 6/6 false compliance passes--restored live (non-streaming) to AUC 1.00 and USD 0 by forwarding. Whole-turn authorization requires a total, fail-closed, declaration-independent recognizer."
+    }
+  ],
+  "tool_items": [
+    {
+      "title": "PixVerse V7",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-13T13:59:23+00:00",
+      "summary": "A flagship AI video model for fast, precise production Discussion | Link"
+    },
+    {
+      "title": "Oey! by VoiceTaking",
+      "url": "https://www.producthunt.com/products/voicetaking",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-13T03:45:22+00:00",
+      "summary": "Meeting notes with AI buddies, plus a one-line journal Discussion | Link"
+    },
+    {
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-12T20:14:56+00:00",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-12T15:38:24+00:00",
+      "summary": "The free group chat for friends and their agents Discussion | Link"
+    },
+    {
+      "title": "Doc2Doodle",
+      "url": "https://www.producthunt.com/products/doc2doodle",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-12T09:11:08+00:00",
+      "summary": "Turn any document into an AI explainer video in minutes Discussion | Link"
+    },
+    {
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-12T06:51:14+00:00",
+      "summary": "AI mastering that runs in your browser – no upload to master Discussion | Link"
+    },
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-12T00:36:06+00:00",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-12T00:11:13+00:00",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "kind": "tool",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "title": "Ralio",
+      "url": "https://www.producthunt.com/products/ralio",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-11T17:21:57+00:00",
+      "summary": "Guardrails, identity and audit for AI agent payments Discussion | Link"
+    }
+  ]
+}
