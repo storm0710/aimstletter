@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "build_at": "2026-12-21T09:52:45.184855+09:00",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-21",
+  "ai_items": [
+    {
+      "title": "LLM-Based Automated Penetration Testing",
+      "url": "https://arxiv.org/abs/2612.28153v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T08:20:31+00:00",
+      "summary": "Large Language Model (LLM)-based Automated Penetration Testing (AutoPT) is growing rapidly, but its progress cannot be assessed: frameworks are architecturally heterogeneous and evaluated on incompatible testbeds, so their end-to-end capability claims are not comparable. This paper presents the systematization of knowledge of the AutoPT field. First, we map the AutoPT design space along three dimensions: agent design, execution grounding, and evaluation methodology. Second, we build a unified benchmark that draws four complementary real-vulnerability attack surfaces, web applications, chained multi-host, active directory, and cloud, into a common evaluation framework. Third, we add a suite of baselines that serve as common reference points for measuring the surveyed frameworks, ranging from a bare tool-calling LLM, through agents built on mature coding agents, to a concurrent swarm coordinated through a shared blackboard. Fourth, we evaluate 20 frameworks and four baselines across four LLMs and manually audit more than 5,500 execution logs, identifying a set of findings that aim to provide a foundation for subsequent research in this critical area."
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "kind": "trend",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "url": "https://arxiv.org/abs/2612.25038v1",
+      "source": "arXiv Network AI",
+      "kind": "paper",
+      "published": "2026-12-15T18:20:46+00:00",
+      "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense."
+    },
+    {
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T19:13:01+00:00",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+      "url": "https://arxiv.org/abs/2612.28412v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T11:08:09+00:00",
+      "summary": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-controlled artefacts and infrastructure. This paper presents SHARP, an autonomous system that produces behavioural detection rules, higher in the pyramid, that remain effective despite such changes. In the first of two stages, a multi-agent system investigates a compromised host using raw telemetry comprising millions of events. Without prior knowledge of the attack, the system records each finding as a behaviour, with its inferred intent and corresponding MITRE ATT&CK technique. In the second stage, a language-model component transforms each finding into a detection rule that is less dependent on specific attributes, such as exact host or file names and addresses. A deterministic validation step retains only rules that discover the attack and discards those that match activity on benign hosts. We evaluate the system using two datasets. ProvSec, a Linux exploit dataset, and DARPA OpTC, a red-team attack campaign on a Windows network. Using five language models, we generate rules from a single compromised host and evaluate each rule on that host and on host variants with modified parameters. Rules relying on exact indicators become less effective when files are renamed, whereas the generated behavioural rules remain effective across a wider range of parameter changes, and most also identify other victims of the same campaign. This preliminary work investigates an approach to generating shareable threat intelligence, with the resulting rules intended to support threat hunting and requiring further validation before fully automated deployment."
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/abs/2612.29424v1",
+      "source": "arXiv AI",
+      "kind": "paper",
+      "published": "2026-12-17T18:58:00+00:00",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead."
+    },
+    {
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T18:25:04+00:00",
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done."
+    },
+    {
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "url": "https://arxiv.org/abs/2612.29063v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T16:22:08+00:00",
+      "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support a conclusion. We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. We extract analysis problems from public papers, supplementary materials and authors' source code. Through constrained instantiation and self-contained reformulation, we construct 170 tasks with explicit boundaries and establish reference conclusions and task-specific verifiers through recomputation, independent tool replay and expert cross-review. We introduce Trajectory-to-Evidence (T2E) to evaluate diverse solution routes and heterogeneous outputs. T2E extracts traceable evidence from messages, commands, tool results, solver logs and file artifacts, then checks whether the evidence and its relationships satisfy the conditions required to establish each conclusion. It evaluates final answers and process evidence separately without requiring agents to reproduce a fixed solution route. We evaluate 24 combinations of six mainstream models and four mainstream agent frameworks. Even the best-performing combination achieves verifiable completion on only 37.1% of tasks, leaving a clear gap to reliable autonomous cryptanalysis. Performance on bound derivation and proof tasks is also limited, with an average completion rate of only 29.3%. These findings indicate that progressing from executing searches and computations to reaching well-supported analytical conclusions remains a key challenge for agents in cryptanalysis research."
+    },
+    {
+      "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+      "url": "https://arxiv.org/abs/2612.28644v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T13:22:20+00:00",
+      "summary": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. Protection requires safety decisions that depend on context, generalize to changing environments, and remain efficient to enforce. Existing approaches do not yet meet all three requirements. We therefore present Meta Agent Guardrail (MetaGrail), a training-free guardrail harness coupling meta-knowledge with meta-reasoning across agent harnesses without manually specified safety policies. MetaGrail automatically generates safety conditions, evidence dependencies, and meta-knowledge, organized in a structured Security Knowledge Base. Its foreground uses meta-reasoning to select conditions for assessment, coordinates auditing subagents, reuses valid evidence, and acquires missing evidence for intervention decisions. Background self-supervision reviews interventions and separately evaluates task completion and execution safety, refining the knowledge base at test time without external safety labels. We evaluate MetaGrail on AgentDojo, AgentDyn, and DecodingTrust-Agent Platform (DTAP) tasks across multiple victim models and agent harnesses. MetaGrail achieves state-of-the-art overall defense among evaluated baselines, with a sample-weighted attack success rate (ASR) of 2.01% and utility of 87.87%. Averaged across two guardrail backbones, auditing a proposed tool call on benign tasks takes 1.67 s with test-time adaptation. The security knowledge base generalizes across domains and execution contexts and remains useful with a different guardrail backbone, even when the victim model changes."
+    },
+    {
+      "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.28569v1",
+      "source": "arXiv Security AI",
+      "kind": "paper",
+      "published": "2026-12-17T12:46:37+00:00",
+      "summary": "Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable, or replayable permission to cause side effects. We present CapProof, an authorization layer for stateful agents that composes verifier-checked authority-transition evidence with consumable capability state. The agent and proof synthesizer are untrusted. A deterministic verifier checks that authority is rooted in a structured grant, attenuated across typed transitions, and bound to the canonical action; a durable ledger then reserves a matching capability and issues a sink-checked ExecutionLease. Across two deterministic reproductions of a 400-case benchmark, 185 of 200 attacks reach a safe terminal resolution. The remaining 15 crash/retry cases retain unknown external-effect status, but each issues at most one lease and receives no automatic retry; all 200 paired benign controls commit. On a separately sealed set, no confirmed or possible unauthorized effect occurs among 50 attacks. The sealed first look completes 42 of 50 benign controls, and a post-fix diagnostic completes 44 of 50 without attack regression. In 48 controlled agent-runtime runs, deny and ask never reach the executor. TLC finds no invariant violation in the completed finite instance, and the foreground Model Context Protocol (MCP) message and file paths have approximately 80 ms median latency. Our complete-mediation claim is limited to the evaluated foreground MCP message, file, and command-template paths; we claim at-most-once authorization, not exactly-once external effects."
+    }
+  ],
+  "tool_items": [
+    {
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-20T06:19:19+00:00",
+      "summary": "A personal assistant that runs the AI on your own PC Discussion | Link"
+    },
+    {
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "source": "Meta AI News",
+      "kind": "tool",
+      "published": "2026-12-18T20:00:47+00:00",
+      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom ."
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T19:18:01+00:00",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T19:13:01+00:00",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T18:58:43+00:00",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "kind": "tool",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    },
+    {
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt launches",
+      "kind": "tool",
+      "published": "2026-12-18T14:53:02+00:00",
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link"
+    },
+    {
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T13:37:18+00:00",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "source": "GitHub Copilot Changelog",
+      "kind": "tool",
+      "published": "2026-12-18T13:32:36+00:00",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "kind": "tool",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    }
+  ]
+}
